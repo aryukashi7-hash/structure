@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Семантична Структура Сайту: Історія Вебтехнологій</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .content-wrapper {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        main {
+            flex: 3;
+            background-color: white;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            margin-right: 20px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            position: sticky;
+            top: 20px;
+            max-height: 400px;
+        }
+
+        aside h3 {
+            margin-top: 0;
+            border-bottom: 2px solid #bdc3c7;
+            padding-bottom: 10px;
+        }
+
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        aside ul li {
+            margin-bottom: 8px;
+        }
+
+        aside ul li a {
+            color: #34495e;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        section {
+            padding: 20px 0;
+        }
+
+        article {
+            border-left: 5px solid #e74c3c;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        h2 { color: #2980b9; border-bottom: 1px dashed #2980b9; padding-bottom: 5px; }
+        h3 { color: #27ae60; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Історія Вебтехнологій</h1>
+    </header>
+
+    <nav>
+        <a href="#early-years">Ранні Роки</a>
+        <a href="#css-dev">Розвиток CSS</a>
+        <a href="#web-apps">Вебзастосунки</a>
+    </nav>
+
+    <div class="content-wrapper">
+        
+        <main>
+            
+            <section id="early-years">
+                <h2>1. Ранні роки Інтернету</h2>
+                <p>У 1991 році з’явилася перша веб-сторінка. Вона містила лише текст та посилання. Ця сторінка, створена Тімом Бернерсом-Лі, була початком World Wide Web. Ранній Інтернет був переважно академічною та дослідницькою мережею, орієнтованою на обмін документами.</p>
+                <article>
+                    <h3 id="html-versions">1.1. HTML 1.0 та 2.0</h3>
+                    <p><strong>HTML 1.0</strong> (хоча формально він не був стандартизований як 1.0) був вкрай простим і дозволяв лише гіперпосилання та базове розміщення тексту. Пізніше <strong>HTML 2.0</strong> (1995 рік) став першою офіційною специфікацією, яка отримала підтримку базового форматування тексту, таблиць і зображень, що зробило веб візуально привабливішим та функціональнішим.</p>
+                </article>
+            </section>
+
+            <section id="css-dev">
+                <h2>2. Розвиток CSS</h2>
+                <p>З ростом складності веб-сторінок виникла потреба відокремити структуру (HTML) від дизайну. У 1996 році з’явилася перша рекомендація CSS1 (Cascading Style Sheets). CSS дозволив розробникам контролювати кольори, шрифти, відступи та розташування елементів. Це був критичний крок, що зробив HTML більш семантичним і пришвидшив завантаження сторінок.</p>
+                <article>
+                    <h3>CSS2 та CSS3</h3>
+                    <p><strong>CSS2</strong> (1998) додав підтримку позиціонування елементів, медіа-типів та складних селекторів. <strong>CSS3</strong> став модульним і приніс такі ключові можливості, як Flexbox, Grid Layout, анімації та тіні, що дозволило створювати сучасні адаптивні дизайни.</p>
+                </article>
+            </section>
+
+            <section id="web-apps">
+                <h2>3. Перехід до вебзастосунків</h2>
+                <p>Еволюція від статичних сторінок до динамічних **вебзастосунків** (Web Applications) була зумовлена розвитком JavaScript. Завдяки AJAX (асинхронний JavaScript та XML) веб-сторінки навчилися оновлювати вміст без необхідності повного перезавантаження. Це відкрило двері для створення складних інтерактивних платформ, таких як Google Maps, Gmail та соціальні мережі.</p>
+                <article>
+                    <h3>Сучасні фреймворки</h3>
+                    <p>Сьогодні розробники використовують фреймворки та бібліотеки (наприклад, React, Angular, Vue.js), щоб будувати односторінкові застосунки (SPA) та керувати складним станом інтерфейсу.</p>
+                </article>
+            </section>
+            
+            <section id="conclusion">
+                <h2>4. Висновки</h2>
+                <p>Веб пройшов шлях від простого обміну текстовими документами до створення високоінтерактивних, динамічних застосунків. Основні принципи — поділ структури (HTML), стилю (CSS) та поведінки (JavaScript) — залишаються актуальними, формуючи фундамент сучасної веброзробки.</p>
+            </section>
+
+        </main>
+        
+        <aside>
+            <h3>🔗 Зміст (Внутрішня Навігація)</h3>
+            <ul>
+                <li><a href="#early-years">1. Ранні роки Інтернету</a>
+                    <ul>
+                         <li><a href="#html-versions">1.1. HTML 1.0 та 2.0</a></li>
+                    </ul>
+                </li>
+                <li><a href="#css-dev">2. Розвиток CSS</a></li>
+                <li><a href="#web-apps">3. Перехід до вебзастосунків</a></li>
+                <li><a href="#conclusion">4. Висновки</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Приклад Семантичної Верстки. Тема: Історія Вебтехнологій.</p>
+    </footer>
+
+</body>
+</html>
